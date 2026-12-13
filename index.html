@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shrawani | Product portfolio</title>
+  <meta name="description" content="Early-career product candidate (B.Tech CS, 2025; Walmart Global Tech People Services). Two case studies on investigating user problems, getting them fixed, and building tools that keep them visible.">
+  <meta name="theme-color" content="#fafaf7">
+  <link rel="canonical" href="https://shrawanii21.github.io/">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTaHJhd2FuaSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxZjRkM2EiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCdQYWxhdGlubyBMaW5vdHlwZScsc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmYWZhZjciPlM8L3RleHQ+Cjwvc3ZnPgo=" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shrawani | Product portfolio">
+  <meta property="og:title" content="Shrawani | Product portfolio">
+  <meta property="og:description" content="I investigate user problems, get them fixed, and build tools that keep them visible. Two Walmart case studies and data projects.">
+  <meta property="og:url" content="https://shrawanii21.github.io/">
+  <meta property="og:image" content="https://shrawanii21.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shrawani, product portfolio. Open to Associate PM, PM Intern and Product Analyst roles.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shrawani | Product portfolio">
+  <meta name="twitter:description" content="I investigate user problems, get them fixed, and build tools that keep them visible.">
+  <meta name="twitter:image" content="https://shrawanii21.github.io/og-image.png">
+  <style>
+:root{
+  --bg:#fafaf7; --panel:#f1f0e9; --ink:#14140f; --muted:#56564d; --line:#dedcd3; --accent:#1f4d3a;
+  --bad:#8a2f1e; --fill-bg:#fff6d6; --fill-ink:#6b5200;
+  --max:1040px; --gutter:clamp(20px,5vw,48px);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121210;--panel:#1a1a17;--ink:#f1f0ea;--muted:#aeada1;--line:#2d2c27;--accent:#7fc4a2;--bad:#f0a08c;--fill-bg:#3a3010;--fill-ink:#f2d98a}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:20;border-radius:4px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;min-height:60px}
+.brand{font-family:var(--serif);font-size:1.15rem;font-weight:600;text-decoration:none;display:inline-block;padding:10px 0}
+nav{margin-left:auto;min-width:0}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:10px 10px;font-size:.9rem;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;transition:color .2s}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;font-size:.95rem;font-weight:500;border-radius:4px;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-small{min-height:40px;padding:6px 12px;font-size:.85rem}
+[hidden]{display:none!important}
+
+/* hero */
+.hero{padding-top:clamp(48px,9vw,104px);padding-bottom:48px}
+.eyebrow{font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 20px}
+h1{font:600 clamp(2rem,5vw,3.4rem)/1.12 var(--serif);letter-spacing:-.02em;margin:0 0 24px;max-width:22ch}
+.lede{font-size:1.1rem;color:var(--muted);max-width:64ch;margin:0 0 32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.start{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.start-label{grid-column:1/-1;margin:0;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+.start-card{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:6px;text-decoration:none;transition:border-color .2s,transform .2s}
+.start-card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.start-kicker{font-size:.78rem;color:var(--muted)}
+.start-title{font:600 1.15rem/1.3 var(--serif)}
+.start-more{font-size:.9rem;color:var(--accent)}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin:48px 0 0;padding-top:28px;border-top:1px solid var(--line)}
+.facts dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.facts dd{margin:4px 0 0;font-size:.95rem}
+
+/* shared */
+.section{padding-top:72px;padding-bottom:24px}
+.label{font:600 .8rem/1 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 28px}
+h3{font:600 clamp(1.5rem,3vw,2.1rem)/1.2 var(--serif);margin:0 0 12px;letter-spacing:-.01em}
+.tag{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:3px;vertical-align:middle;white-space:nowrap}
+.tag-done{background:var(--accent);color:var(--bg)}
+.tag-next{border:1px solid var(--muted);color:var(--muted)}
+.fill{background:var(--fill-bg);color:var(--fill-ink);padding:2px 6px;border-radius:3px;border:1px dashed currentColor}
+p.fill,dd.fill{display:block}
+
+/* case studies: dominant band */
+.band{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:64px 0 24px;margin-top:24px}
+.case{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(24px,4vw,48px);margin-bottom:40px}
+.case-head{margin-bottom:24px}
+.case h3{font-size:clamp(1.7rem,3.6vw,2.5rem);max-width:24ch}
+.meta{font-size:.82rem;color:var(--muted);margin:0 0 10px}
+
+.glance{display:grid;grid-template-columns:repeat(3,1fr);margin:0 0 32px;border-top:2px solid var(--ink)}
+.glance div{padding:16px 20px 16px 0}
+.glance div+div{padding-left:20px;border-left:1px solid var(--line)}
+.glance dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.glance dd{margin:4px 0 0;font-size:1rem}
+
+.block{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.block-title{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:600 1.15rem/1.3 var(--serif);margin:0 0 18px}
+.block-intro{margin:-8px 0 14px;color:var(--muted);font-size:.92rem}
+.block-pm{border:1px dashed var(--muted);border-radius:6px;padding:24px}
+.block ul,.block ol{margin:0;padding-left:1.15em}
+.block li{margin-bottom:6px}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 48px}
+.case-grid section>*:last-child{margin-bottom:0}
+h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
+.case-grid p{margin:0 0 10px}
+.status-key{font-size:.85rem;color:var(--muted);margin-bottom:28px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+
+/* flow diagram */
+.flow{margin:0 0 8px;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.flow-note{font-size:.85rem;color:var(--muted);margin:0 0 16px}
+.flow-note strong{color:var(--ink)}
+.lane+.lane{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.lane h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;color:var(--muted)}
+.nodes{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.node{position:relative;flex:1;min-width:0;padding:12px 14px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);font-size:.92rem;line-height:1.35;display:flex;flex-direction:column;gap:2px}
+.node:not(:last-child)::after{content:"→";position:absolute;right:-22px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.node small{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.node.bad{border-color:var(--bad);color:var(--bad)}
+.node.good{border-color:var(--accent);background:var(--accent);color:var(--bg);font-weight:600}
+.intended{margin:12px 0 0;padding:10px 14px;border:1px dashed var(--muted);border-radius:4px;font-size:.88rem;color:var(--muted);max-width:calc(33.3% - 10px);min-width:200px}
+
+/* showcase and conceptual mockup */
+.showcase{margin:0 0 8px}
+.mock-wrap{margin:0;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.mock-pair{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.mock{border:1px solid var(--line);border-radius:6px;background:var(--bg);overflow:hidden}
+.mock-bar{padding:8px 14px;border-bottom:1px solid var(--line);font-size:.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.mock-tile{margin:14px;padding:12px 14px;border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column}
+.mock-tile small{font-size:.75rem;color:var(--muted)}
+.mock-tile b{font:600 1.5rem/1.3 var(--serif);color:var(--muted)}
+.mock table{width:calc(100% - 28px);margin:0 14px 14px;border-collapse:collapse;font-size:.88rem}
+.mock th,.mock td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+.mock th{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.mock td{color:var(--muted)}
+.mock-lines{padding:0 14px 14px;display:grid;gap:10px}
+.mock-lines i{display:block;height:10px;border-radius:2px;background:var(--line)}
+.mock-lines i:nth-child(2){width:80%}.mock-lines i:nth-child(3){width:60%}
+.shots{display:grid;gap:16px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.shots figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+
+/* projects */
+.project{border:1px solid var(--line);border-radius:6px;padding:28px;margin-bottom:16px;transition:border-color .2s}
+.project:hover{border-color:var(--muted)}
+.project h3{font-size:1.5rem}
+.project dl{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px 32px}
+.project dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.project dd{margin:2px 0 0;font-size:.95rem}
+.project.compact{padding:0;background:transparent}
+.project.compact summary{cursor:pointer;padding:18px 24px;font:600 1.05rem/1.3 var(--serif);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;min-height:44px}
+.project.compact summary span{font:500 .8rem var(--sans);color:var(--muted)}
+.project.compact dl{padding:0 24px 24px}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:14px}
+.steps li::before{content:"0" counter(s);font-size:.8rem;color:var(--muted)}
+.steps h3{font-size:1.25rem;margin:4px 0 6px}
+.steps p{margin:0;color:var(--muted);font-size:.95rem}
+
+.bg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.bg-grid h3{font:600 .8rem/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 14px}
+.bg-grid h3.spaced{margin-top:28px}
+.plain{margin:0;padding-left:1.1em;color:var(--muted)}
+.plain li{margin-bottom:6px}
+.role{font:600 1.1rem/1.3 var(--serif);margin:0}
+.sub{color:var(--muted);font-size:.9rem;margin:2px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);padding:4px 12px;border-radius:999px;font-size:.9rem}
+
+/* contact */
+.contact{padding-bottom:72px}
+.contact-card{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding:clamp(24px,4vw,40px);border:1px solid var(--ink);border-radius:8px}
+.big{font:500 clamp(1.35rem,2.8vw,1.9rem)/1.3 var(--serif);margin:0 0 12px}
+.contact-sub{margin:0;color:var(--muted)}
+.contact-list{list-style:none;margin:0;padding:0;align-self:center}
+.contact-list li{display:flex;flex-direction:column;padding:12px 0;border-bottom:1px solid var(--line)}
+.contact-list li:last-child{border-bottom:0}
+.contact-list span{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.contact-list a{font-weight:500;overflow-wrap:anywhere;padding:4px 0}
+.foot{display:flex;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.foot p{margin:0}
+
+.reveal{opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn,.project,.start-card{transition:none}
+}
+@media (max-width:900px){
+  .bar{flex-wrap:wrap;gap:0 16px;padding-top:6px}
+  .bar .btn-small{margin-left:auto}
+  nav{order:3;flex:0 0 100%;margin-left:0;overflow-x:auto;scrollbar-width:thin}
+  nav ul{width:max-content}
+  html{scroll-padding-top:112px}
+  .glance,.case-grid,.project dl,.bg-grid,.start,.contact-card{grid-template-columns:1fr}
+  .glance div,.glance div+div{padding:12px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .mock-pair{grid-template-columns:1fr}
+  .nodes{flex-direction:column;gap:22px}
+  .node:not(:last-child)::after{content:"↓";right:auto;left:16px;top:auto;bottom:-22px;transform:none}
+  .intended{max-width:none}
+}
+@media (max-width:520px){
+  body{font-size:16.5px}
+  .steps{grid-template-columns:1fr}
+  .actions .btn{width:100%}
+  .case{padding:20px 16px}
+  .block-pm{padding:16px}
+  .foot{flex-direction:column}
+}
+.project.compact-note{padding:20px 24px}
+.project.compact-note h3{font-size:1.15rem;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.project.compact-note p{margin:0;color:var(--muted);font-size:.95rem;max-width:68ch}
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">Shrawani</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#case-ivr">IVR case</a></li>
+          <li><a href="#case-qa">QA dashboard</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small" data-resume href="#" hidden>Resume</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-h">
+      <p class="eyebrow">Open to Associate PM · PM Intern · Product Analyst roles</p>
+      <h1 id="hero-h">I investigate user problems, get them fixed, and build tools that keep them visible.</h1>
+      <p class="lede">
+        I'm a Computer Science graduate (B.Tech, 2025). In 2026 I worked in Walmart Global Tech People Services,
+        resolving issues for associates, candidates and People Leads, and saw where hiring and onboarding systems let people down.
+        I trace those problems to a cause, take them to the people who own the fix, and build tools that make quality and
+        problems easier to see. I'm now moving into product management.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#case-ivr">Read the case studies</a>
+        <a class="btn btn-ghost" data-resume href="#" hidden>Download resume</a>
+        <a class="btn btn-ghost" data-linkedin href="#" hidden>LinkedIn</a>
+        <a class="btn btn-ghost" href="mailto:shrawaniroy14@gmail.com">Email me</a>
+      </div>
+
+      <div class="start" aria-label="Start here">
+        <p class="start-label">Start here</p>
+        <a class="start-card" href="#case-ivr">
+          <span class="start-kicker">Case study 01 · Investigation and escalation</span>
+          <span class="start-title">Canadian candidates were being routed to the US support team</span>
+          <span class="start-more">Noticed, investigated and escalated; resolved →</span>
+        </a>
+        <a class="start-card" href="#case-qa">
+          <span class="start-kicker">Case study 02 · Built</span>
+          <span class="start-title">A QA dashboard for agent and team quality</span>
+          <span class="start-more">Individual pass/fail scores and team QA percentages →</span>
+        </a>
+      </div>
+
+      <dl class="facts">
+        <div><dt>Most recent role</dt><dd>People Services / Resolution Specialist, Walmart Global Tech (Feb–Oct 2026)</dd></div>
+        <div><dt>Foundation</dt><dd>B.Tech CSE, Dayananda Sagar University, 2025</dd></div>
+        <div><dt>Works with</dt><dd>SQL, Python, Power BI, Workday, ServiceNow</dd></div>
+      </dl>
+    </section>
+
+    <div class="band" aria-label="Walmart case studies">
+      <div class="wrap">
+        <h2 class="label">Selected case studies · Walmart Global Tech</h2>
+
+        <!-- CASE 1 -->
+        <article class="case" id="case-ivr" aria-labelledby="ivr-h">
+          <header class="case-head">
+            <p class="meta">Case study 01 · Investigation and escalation</p>
+            <h3 id="ivr-h">Canadian candidates were being routed to the US support team</h3>
+          </header>
+
+          <dl class="glance">
+            <div><dt>Problem</dt><dd>Candidates calling from Canada reached the US team instead of the Canadian one.</dd></div>
+            <div><dt>My role</dt><dd>Noticed the pattern, investigated it and escalated it to the owners.</dd></div>
+            <div><dt>Outcome</dt><dd>The issue was resolved after escalation.</dd></div>
+          </dl>
+
+          <figure class="flow">
+            <figcaption class="flow-note"><strong>Conceptual illustration.</strong> A simplified view of the user journey and how the issue was handled. It is not Walmart's system architecture.</figcaption>
+            <div class="lane">
+              <h4>What the candidate experienced</h4>
+              <ol class="nodes">
+                <li class="node">Canadian candidate calls support</li>
+                <li class="node">Chooses options in the IVR menu</li>
+                <li class="node bad"><span>Reaches the US team</span><small>Incorrect routing</small></li>
+              </ol>
+              <p class="intended">Intended destination: the Canadian support team</p>
+            </div>
+            <div class="lane">
+              <h4>How it was addressed</h4>
+              <ol class="nodes">
+                <li class="node">Pattern noticed</li>
+                <li class="node">Investigated, evidence gathered</li>
+                <li class="node">Escalated to the owners</li>
+                <li class="node good"><span>Resolved</span></li>
+              </ol>
+            </div>
+          </figure>
+
+          <div class="block">
+            <h4 class="block-title"><span class="tag tag-done">Actual work</span> What happened</h4>
+            <div class="case-grid">
+              <section>
+                <h5>Context</h5>
+                <p>I worked in US People Services at Walmart Global Tech, supporting associates, candidates and People Leads on recruiting, hiring and onboarding questions. Candidates reach support by phone, and an IVR (interactive voice response) menu sends them to the right team.</p>
+              </section>
+              <section>
+                <h5>The user problem</h5>
+                <p>Candidates calling from Canada were reaching the US team. They were speaking to people who handle a different country's hiring process, which costs them time while they are waiting on a job.</p>
+              </section>
+              <section>
+                <h5>What I did</h5>
+                <p>I noticed that Canadian candidates were ending up with the US team, investigated the issue, and escalated it to the teams who could fix it instead of absorbing it in the support queue.</p>
+              </section>
+              <section>
+                <h5>Who was affected</h5>
+                <ul>
+                  <li><strong>Canadian candidates:</strong> reached the wrong team.</li>
+                  <li><strong>US People Services agents:</strong> handled calls outside their remit.</li>
+                  <li><strong>Canadian support team:</strong> not receiving calls meant for them.</li>
+                </ul>
+              </section>
+              <section>
+                <h5>Outcome</h5>
+                <p>The routing issue was resolved after escalation.</p>
+              </section>
+            </div>
+          </div>
+
+          <div class="block block-pm">
+            <h4 class="block-title"><span class="tag tag-next">Proposed</span> What I would do next as a PM</h4>
+            <p class="block-intro">These are my suggestions, not work I carried out.</p>
+            <ul>
+              <li>Define a success measure for routing, such as the share of calls that reach the correct team first time, tracked by country.</li>
+              <li>Review or alert on routing changes, so a regional mismatch is caught before candidates report it.</li>
+              <li>Check whether other regions or call types share the same failure.</li>
+              <li>Give agents a simple way to flag "wrong queue" contacts so patterns become visible.</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h4 class="block-title">What I learned</h4>
+            <p>Support is where product defects show up first, but only if a repeated complaint is treated as a signal rather than a queue item. The useful moves were separating the symptom from its cause, collecting evidence the owners could act on, and routing the problem to the team that could fix it.</p>
+          </div>
+        </article>
+
+        <!-- CASE 2 -->
+        <article class="case" id="case-qa" aria-labelledby="qa-h">
+          <header class="case-head">
+            <p class="meta">Case study 02 · Built with Code Puppy</p>
+            <h3 id="qa-h">A QA dashboard that makes quality visible to agents and leads</h3>
+          </header>
+
+          <dl class="glance">
+            <div><dt>Problem</dt><dd>Quality results were hard to see at agent and team level.</dd></div>
+            <div><dt>My role</dt><dd>Built the dashboard.</dd></div>
+            <div><dt>What it shows</dt><dd>Individual agent pass/fail scores and team-level QA percentages.</dd></div>
+          </dl>
+
+          <div class="status-key" aria-label="Key">
+            <span class="tag tag-done">Actual work</span> built by me
+            <span class="tag tag-next">Proposed</span> what I would add
+          </div>
+
+          <!-- Dashboard showcase -->
+          <section class="showcase" id="qa-showcase" aria-labelledby="show-h">
+            <h4 id="show-h" class="block-title">Dashboard showcase</h4>
+            <div id="shots" class="shots" hidden></div>
+            <figure id="mockup" class="mock-wrap">
+              <figcaption class="flow-note"><strong>Conceptual UI mockup.</strong> An illustrative layout of the information the dashboard shows. It is not a screenshot of the Walmart implementation and contains no real data.</figcaption>
+              <div class="mock-pair" aria-hidden="true">
+                <div class="mock">
+                  <div class="mock-bar"><span>Lead view</span></div>
+                  <div class="mock-tile"><small>Team QA %</small><b>—%</b></div>
+                  <table>
+                    <thead><tr><th>Agent</th><th>Pass</th><th>Fail</th></tr></thead>
+                    <tbody>
+                      <tr><td>Agent A</td><td>—</td><td>—</td></tr>
+                      <tr><td>Agent B</td><td>—</td><td>—</td></tr>
+                      <tr><td>Agent C</td><td>—</td><td>—</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="mock">
+                  <div class="mock-bar"><span>Associate view</span></div>
+                  <div class="mock-tile"><small>My results</small><b>— pass · — fail</b></div>
+                  <div class="mock-lines"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <p class="flow-note sr-only">Two panels: a lead view with a team QA percentage and an agent table of pass and fail counts, and an associate view with an individual results summary.</p>
+            </figure>
+          </section>
+
+          <div class="block">
+            <h4 class="block-title"><span class="tag tag-done">Actual work</span> What I built and why</h4>
+            <div class="case-grid">
+              <section>
+                <h5>The problem</h5>
+                <p>Quality results were hard to see for an individual agent or a whole team, so it was difficult to know where things stood or who might need support.</p>
+              </section>
+              <section>
+                <h5>Users and their needs</h5>
+                <ul>
+                  <li><strong>Agents:</strong> see their own pass/fail results.</li>
+                  <li><strong>Team leads:</strong> see the team QA percentage across the team.</li>
+                </ul>
+              </section>
+              <section>
+                <h5>What it does</h5>
+                <ul>
+                  <li>Shows each agent's pass/fail scores.</li>
+                  <li>Rolls them up into a team-level QA percentage.</li>
+                  <li>Offers an associate view and a lead view.</li>
+                </ul>
+              </section>
+              <section>
+                <h5>Why two views</h5>
+                <p>An associate and a lead ask different questions. The associate asks "how am I doing?" and the lead asks "how is the team doing?". Separate views keep each answer in front of the person who needs it.</p>
+              </section>
+            </div>
+          </div>
+
+          <div class="block block-pm">
+            <h4 class="block-title"><span class="tag tag-next">Proposed</span> Where I would take it next</h4>
+            <p class="block-intro">These are my suggestions, not features I built.</p>
+            <ul>
+              <li>Trends over time, so a lead can tell improvement from a one-off.</li>
+              <li>A breakdown by the criteria most often failed, to aim coaching.</li>
+              <li>Alerts when a team drops below a threshold the lead sets.</li>
+              <li>Agreed metric definitions with QA owners, so "pass" means the same everywhere.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <section class="wrap section" id="projects" aria-labelledby="proj-h">
+      <h2 id="proj-h" class="label">Data projects</h2>
+      <article class="project">
+        <h3>Customer churn analysis</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>Which customers are likely to leave, and what do they have in common?</dd></div>
+          <div><dt>Why it matters</dt><dd>Retention and product teams can focus limited effort on the customers most at risk, and see which behaviours or attributes tend to come before someone leaves.</dd></div>
+          <div><dt>Skills shown</dt><dd>Turning raw records into a question a team can act on.</dd></div>
+          <div><dt>Detail</dt><dd>I'm happy to walk through the data, method, findings and limitations in an interview.</dd></div>
+        </dl>
+      </article>
+
+      <article class="project compact-note">
+        <h3>Stock price prediction <span class="tag tag-next">Exploratory</span></h3>
+        <p>An exploration of whether historical price data can say anything useful about near-term movement. Historical prices do not guarantee future ones, so I treat it as practice in modelling and evaluation, not as a trading tool.</p>
+      </article>
+    </section>
+
+    <section class="wrap section" id="approach" aria-labelledby="app-h">
+      <h2 id="app-h" class="label">How I approach problems</h2>
+      <ol class="steps">
+        <li><h3>Spot</h3><p>Treat a repeated contact as a signal, not just a ticket to close.</p></li>
+        <li><h3>Trace</h3><p>Reproduce it and gather evidence before proposing a cause.</p></li>
+        <li><h3>Escalate</h3><p>Give the owner a clear case they can act on, and follow it through.</p></li>
+        <li><h3>Measure</h3><p>Decide what "fixed" looks like and make it visible.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap section" id="background" aria-labelledby="bg-h">
+      <h2 id="bg-h" class="label">Background</h2>
+      <div class="bg-grid">
+        <div>
+          <h3>Experience</h3>
+          <p class="role">People Services / Resolution Specialist</p>
+          <p class="sub">Walmart Global Tech, US People Services · Feb–Oct 2026</p>
+          <p>Resolved issues for associates, candidates and People Leads across recruiting, hiring, onboarding and associate data management. Worked in Workday and ServiceNow, and handled escalations.</p>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <p class="role">B.Tech, Computer Science Engineering</p>
+          <p class="sub">Dayananda Sagar University · 2025</p>
+          <h3 class="spaced">Certifications</h3>
+          <ul class="plain">
+            <li>Data Analytics (IBM)</li>
+            <li>Excel Basics for Data Analysis (IBM)</li>
+            <li>Statistics with SAS (Coursera)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li>SQL</li><li>Python</li><li>Power BI</li><li>Workday</li><li>ServiceNow</li><li>Code Puppy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section contact" id="contact" aria-labelledby="c-h">
+      <h2 id="c-h" class="label">Contact</h2>
+      <div class="contact-card">
+        <div>
+          <p class="big">Hiring for an Associate PM, PM Intern or Product Analyst role?</p>
+          <p class="contact-sub">I'd be glad to walk you through either case study, including the decisions and the parts I would do differently.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:shrawaniroy14@gmail.com">shrawaniroy14@gmail.com</a></li>
+          <li data-linkedin-row hidden><span>LinkedIn</span><a data-linkedin href="#" hidden>View profile</a></li>
+          <li data-resume-row hidden><span>Resume</span><a data-resume href="#" hidden>Download PDF</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="yr">2026</span> Shrawani</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <script>
+/* ---------- Configuration (the only part you need to edit) ----------
+   Resume and LinkedIn links stay hidden until the value is valid, so the
+   site never shows a dead link.
+   - RESUME_URL:   a PDF in this repo (e.g. "assets/Shrawani-Resume.pdf",
+                   checked to exist before it is shown) or an https URL to a PDF.
+   - LINKEDIN_URL: an https://www.linkedin.com/in/... profile URL.
+   - SCREENSHOTS:  real dashboard images in this repo. When empty, the
+                   labelled conceptual mockup is shown. Only use images that
+                   contain no confidential or personal data.
+   Example screenshot entry:
+   { src: "assets/qa-dashboard.png", alt: "What the screenshot shows",
+     caption: "Short caption", width: 1600, height: 900 }
+------------------------------------------------------------------ */
+var RESUME_URL = "";
+var LINKEDIN_URL = "";
+var SCREENSHOTS = [];
+
+(function () {
+  "use strict";
+
+  function isLinkedIn(u) {
+    try {
+      var x = new URL(u);
+      return x.protocol === "https:" &&
+        /(^|\.)linkedin\.com$/i.test(x.hostname) &&
+        x.pathname.length > 1;
+    } catch (e) { return false; }
+  }
+  function resumeKind(u) {
+    if (/^[\w\-.\/]+\.pdf$/i.test(u) && u.indexOf("..") === -1 && u.charAt(0) !== "/") return "local";
+    try {
+      var x = new URL(u);
+      if (x.protocol === "https:" && /\.pdf$/i.test(x.pathname)) return "remote";
+    } catch (e) {}
+    return "";
+  }
+  function show(selector, url, opts) {
+    document.querySelectorAll(selector).forEach(function (el) {
+      el.href = url;
+      if (opts.download) el.setAttribute("download", "");
+      if (opts.external) { el.target = "_blank"; el.rel = "noopener noreferrer"; }
+      el.hidden = false;
+    });
+    document.querySelectorAll(opts.row).forEach(function (r) { r.hidden = false; });
+  }
+
+  if (isLinkedIn(LINKEDIN_URL)) {
+    show("[data-linkedin]", LINKEDIN_URL, { external: true, row: "[data-linkedin-row]" });
+  } else if (LINKEDIN_URL) {
+    console.warn("LINKEDIN_URL is not a valid https LinkedIn profile URL; link hidden.");
+  }
+
+  var kind = resumeKind(RESUME_URL);
+  var resumeOpts = { download: true, row: "[data-resume-row]" };
+  if (kind === "remote") {
+    show("[data-resume]", RESUME_URL, resumeOpts);
+  } else if (kind === "local") {
+    fetch(RESUME_URL, { method: "HEAD" }).then(function (r) {
+      if (r.ok) show("[data-resume]", RESUME_URL, resumeOpts);
+      else console.warn("RESUME_URL file not found; link hidden.");
+    }).catch(function () { console.warn("RESUME_URL could not be checked; link hidden."); });
+  } else if (RESUME_URL) {
+    console.warn("RESUME_URL must be a .pdf path in this repo or an https URL; link hidden.");
+  }
+
+  var yr = document.getElementById("yr");
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  /* Real screenshots replace the conceptual mockup only if they load. */
+  var shots = document.getElementById("shots");
+  var mock = document.getElementById("mockup");
+  if (shots && mock && SCREENSHOTS.length) {
+    var loaded = 0;
+    SCREENSHOTS.forEach(function (s) {
+      if (!/^[\w\-.\/]+\.(png|jpe?g|webp)$/i.test(s.src || "") || (s.src || "").indexOf("..") !== -1) return;
+      var fig = document.createElement("figure");
+      var img = new Image();
+      img.src = s.src; img.alt = s.alt || "Dashboard screenshot";
+      img.decoding = "async"; // not lazy: images inside a hidden container never start loading
+      if (s.width && s.height) { img.width = s.width; img.height = s.height; }
+      img.addEventListener("load", function () {
+        loaded++; shots.hidden = false; mock.hidden = true;
+      });
+      img.addEventListener("error", function () { fig.remove(); });
+      fig.appendChild(img);
+      if (s.caption) { var c = document.createElement("figcaption"); c.textContent = s.caption; fig.appendChild(c); }
+      shots.appendChild(fig);
+    });
+  }
+
+  /* Highlight the current section in the nav. */
+  var links = {};
+  document.querySelectorAll("nav a[href^='#']").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if ("IntersectionObserver" in window) {
+    var nav = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        Object.keys(links).forEach(function (k) { links[k].removeAttribute("aria-current"); });
+        var a = links[e.target.id];
+        if (a) {
+          a.setAttribute("aria-current", "true");
+          if (a.scrollIntoView && window.innerWidth <= 900) {
+            var n = a.closest("nav");
+            if (n) n.scrollTo({ left: a.offsetLeft - 16, behavior: reduce ? "auto" : "smooth" });
+          }
+        }
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    Object.keys(links).forEach(function (id) {
+      var t = document.getElementById(id); if (t) nav.observe(t);
+    });
+
+    if (!reduce) {
+      var items = document.querySelectorAll(".project, .steps li, .start-card");
+      items.forEach(function (el) { el.classList.add("reveal"); });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.08 });
+      items.forEach(function (el) { io.observe(el); });
+    }
+  }
+})();
+</script>
+</body>
+</html>
